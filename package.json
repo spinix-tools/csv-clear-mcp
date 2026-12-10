@@ -1,0 +1,15 @@
+{
+  "name": "csv-clear-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server: compare an old and a new CSV by an ID column (updated, added, old-only rows, cells that became blank, removed columns). Read-only, no network. Free edition: up to 100 records per file.",
+  "bin": { "csv-clear-mcp": "bin/csv-clear-mcp.js" },
+  "main": "bin/csv-clear-mcp.js",
+  "files": ["bin", "lib", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["mcp", "model-context-protocol", "csv", "diff", "compare", "localization", "ren'py"],
+  "author": "Spinix Tools",
+  "license": "MIT",
+  "homepage": "https://github.com/spinix-tools/csv-clear-mcp",
+  "repository": { "type": "git", "url": "https://github.com/spinix-tools/csv-clear-mcp.git" }
+}
