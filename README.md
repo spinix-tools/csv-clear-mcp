@@ -1,5 +1,7 @@
 # CSV Clear MCP
 
+[![spinix-tools/csv-clear-mcp MCP server](https://glama.ai/mcp/servers/spinix-tools/csv-clear-mcp/badges/score.svg)](https://glama.ai/mcp/servers/spinix-tools/csv-clear-mcp)
+
 A local MCP server with one read-only tool, `compare_csv`. It compares an old and a new version of a CSV file by an ID column and tells your AI assistant what changed:
 
 - records that were updated, added, or exist only in the old file
