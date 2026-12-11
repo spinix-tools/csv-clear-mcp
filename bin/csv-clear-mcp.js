@@ -8,7 +8,7 @@ const path = require('path');
 const readline = require('readline');
 const core = require('../lib/csv-clear-core.js');
 
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 const FREE_LIMIT = 100; // data records per file, the same limit as the free browser edition
 const FULL_EDITION = 'https://spinxix.itch.io/csv-clear';
 const MAX_FILE_BYTES = 5000000; // the parser's own limit
@@ -57,10 +57,10 @@ function readCSVFile(p, label) {
 function limitMessage(name, count) {
   return [
     'This free MCP edition compares up to ' + FREE_LIMIT + ' records per file; ' + name + ' has ' + count.toLocaleString('en-US') + '. ' +
-      'The full CSV Clear (¥1,480, one offline HTML file, no record limit) is at ' + FULL_EDITION + ' . ' +
+      'The full CSV Clear is a separate offline HTML app (¥1,480, not an MCP server) that compares files of up to 20,000 rows and 5 MB each: ' + FULL_EDITION + ' . ' +
       'You can also split the file and compare each part here.',
     '無料の MCP 版で比べられるのは 1ファイル ' + FREE_LIMIT + ' 件までです（' + name + ' は ' + count.toLocaleString('ja-JP') + ' 件）。' +
-      '件数の上限がない CSV Clear 製品版（¥1,480、オフラインで動く HTML 1つ）は ' + FULL_EDITION + ' にあります。' +
+      'CSV Clear 製品版は MCP ではなく、オフラインで動く HTML の別のアプリです（¥1,480、1ファイル 20,000 行・5 MB まで）：' + FULL_EDITION + ' 。' +
       'ファイルを分けて、ここで1つずつ比べることもできます。'
   ].join('\n');
 }

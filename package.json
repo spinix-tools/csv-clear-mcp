@@ -1,6 +1,6 @@
 {
   "name": "csv-clear-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local MCP server: compare an old and a new CSV by an ID column (updated, added, old-only rows, cells that became blank, removed columns). Read-only, no network. Free edition: up to 100 records per file.",
   "bin": { "csv-clear-mcp": "bin/csv-clear-mcp.js" },
   "main": "bin/csv-clear-mcp.js",

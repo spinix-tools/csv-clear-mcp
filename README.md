@@ -26,7 +26,7 @@ Ask your assistant something like *"Compare examples/old.csv and examples/new.cs
 and gets:
 
 ```
-CSV Clear MCP 0.1.0 (free edition)
+CSV Clear MCP 0.1.1 (free edition)
 Compared old.csv -> new.csv by SKU
 Records: old 3, new 3
 Updated: 2 (unchanged 0)
@@ -92,7 +92,7 @@ Each key must be unique and not blank in each file; otherwise the tool stops and
 - At most 200 change lines are listed in one reply; the counts always cover every change.
 - It compares; it does not merge, clean or rewrite files.
 
-The full CSV Clear (¥1,480, one offline HTML file) has no record limit and adds cleanup and saved recipes: https://spinxix.itch.io/csv-clear
+The full CSV Clear is a separate app (¥1,480, one offline HTML file, not an MCP server). It compares files of up to 20,000 rows and 5 MB each (500,000 cells in total) and adds cleanup and saved recipes: https://spinxix.itch.io/csv-clear
 
 ## Test
 
@@ -123,7 +123,7 @@ The code was written with AI assistance (Claude), and tested by running it.
 
 ファイルは2つ読むだけで、書き換えず、ネットにも出ません。**無料版は 1ファイル 100 件まで**です。超えたときは件数と製品版の場所、「ファイルを分けて比べる」方法を返します。
 
-入れ方は上の Install と同じです（Node.js 18 以上）。件数の上限がない製品版（¥1,480、オフラインで動く HTML 1つ、整理とレシピの保存つき）は https://spinxix.itch.io/csv-clear にあります。
+入れ方は上の Install と同じです（Node.js 18 以上）。製品版の CSV Clear は MCP ではなく、オフラインで動く HTML 1つの別のアプリです（¥1,480）。1ファイル 20,000 行・5 MB まで（比べるセルは合計 50 万まで）を比べられ、整理とレシピの保存がつきます：https://spinxix.itch.io/csv-clear
 
 コードは AI（Claude）の助けを借りて書き、動かして試験しています。
 
